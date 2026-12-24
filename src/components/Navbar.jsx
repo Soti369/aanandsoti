@@ -43,7 +43,7 @@ function Navbar() {
           </Link>
 
           <Link to="/about" className="text-xl">
-            👻|About Me
+            👻|About Alpha
           </Link>
 
           <Link to="/home" className="text-xl">
