@@ -36,7 +36,7 @@ function LogoComponent() {
               <form onSubmit={handleSubmit}>
                 <div className=" hover:bg-yellow-200 w-72 rounded-xl p-9 h-72 ease-in-out duration-1000 ">
                   <div className="h-48">
-                    <label className="font-mono text-sm mt-2">Username</label>
+                    <label className="font-mono text-sm mt-2">Username hello</label>
                     <br />
                     <input
                       className="w-56 h-8 rounded-3xl border-2 border-black pl-3 mb-3"
